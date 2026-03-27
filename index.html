@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Code</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:Arial;">
+
+<h1>🔐 Code eingeben</h1>
+
+<input type="password" id="code">
+<button onclick="check()">OK</button>
+
+<p id="text"></p>
+
+<script>
+function check() {
+  var richtig = "12141618"; // DEIN CODE
+  var eingabe = document.getElementById("code").value;
+
+  if(eingabe === richtig) {
+    document.getElementById("text").innerHTML = "✅ Richtig! Notiz des Königs: Begebt euch zu einem Ort von welchen ihr die Sonne nach Norden beobachten könnt. Folgt dem Licht bis es gebrochen wird. Sammle alle Umschläge auf dem Weg.";
+  } else {
+    document.getElementById("text").innerHTML = "❌ Falsch! Versuch es nochmal.";
+  }
+}
+</script>
+
+</body>
+</html>
